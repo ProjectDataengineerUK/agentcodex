@@ -1,7 +1,7 @@
 # Update Report
 
-- generated_at: 2026-04-23T18:09:30.315898+00:00
-- mode: dry-run
+- generated_at: 2026-12-11T23:56:15.540602+00:00
+- mode: apply
 - checked_sources: 25
 - changed_sources: 0
 - blocked_sources: 25
@@ -24,7 +24,7 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
 
 ## mcp-servers
 
@@ -35,7 +35,7 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
 
 ## llama-index
 
@@ -46,7 +46,7 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
 
 ## unstructured
 
@@ -57,7 +57,7 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
 
 ## qdrant
 
@@ -68,7 +68,7 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
 
 ## qdrant-mcp-server
 
@@ -79,7 +79,7 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
 
 ## airbyte
 
@@ -90,7 +90,7 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
 
 ## dbt-core
 
@@ -101,7 +101,7 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
 
 ## snowflake-mcp
 
@@ -112,7 +112,7 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
 
 ## azure-sdk-python
 
@@ -123,7 +123,7 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
 
 ## azure-search-openai-demo
 
@@ -134,7 +134,7 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
 
 ## databricks-bundle-examples
 
@@ -145,7 +145,7 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
 
 ## unity-catalog
 
@@ -156,7 +156,7 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
 
 ## openmetadata
 
@@ -167,7 +167,7 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
 
 ## openlineage
 
@@ -178,7 +178,7 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
 
 ## marquez
 
@@ -189,7 +189,7 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
 
 ## phoenix
 
@@ -200,7 +200,7 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
 
 ## langfuse
 
@@ -211,7 +211,7 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
 
 ## opentelemetry-specification
 
@@ -222,7 +222,7 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
 
 ## opa
 
@@ -233,7 +233,7 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
 
 ## openapi-specification
 
@@ -244,7 +244,7 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
 
 ## asyncapi-spec
 
@@ -255,7 +255,7 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
 
 ## protobuf
 
@@ -266,7 +266,7 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
 
 ## json-schema-spec
 
@@ -277,7 +277,7 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
 
 ## soda-core
 
@@ -288,4 +288,4 @@
 - change_detected: unknown
 - update_status: blocked
 - human_status: network-blocked
-- notes: <urlopen error [Errno -3] Temporary failure in name resolution>
+- notes: HTTP Error 403: rate limit exceeded
