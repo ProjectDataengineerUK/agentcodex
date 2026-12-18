@@ -2,127 +2,127 @@ version: 0.1.0
 description: observed upstream repository state for trusted public sources used by AgentCodex
 entries:
   - source_id: airbyte
-    observed_ref: 3fa3fdc10b38b26613202d636cc7a7746b8e3ac9
-    observed_at: 2026-04-23T11:55:33.211675+00:00
-    update_status: synced
-    notes: metadata captured
+    observed_ref: 2c39cf4434d764053ae1fd976259fd7011d38621
+    observed_at: 2026-12-18T13:23:35.177734+00:00
+    update_status: drifted
+    notes: new upstream ref detected
   - source_id: asyncapi-spec
     observed_ref: 
-    observed_at: 2026-04-23T11:55:48.692979+00:00
+    observed_at: 2026-12-18T13:23:49.955848+00:00
     update_status: blocked
     notes: HTTP Error 403: rate limit exceeded
   - source_id: azure-sdk-python
-    observed_ref: bcea9f059f24ee77e047591cdeb415f07ac94655
-    observed_at: 2026-04-23T11:55:40.122390+00:00
-    update_status: synced
-    notes: metadata captured
+    observed_ref: 803a069999062288f9ebbc08fc9af726c4ff02b5
+    observed_at: 2026-12-18T13:23:39.324242+00:00
+    update_status: drifted
+    notes: new upstream ref detected
   - source_id: azure-search-openai-demo
-    observed_ref: 95ce0c9484b338b3819914d0c1a1fa8d19a3ff9b
-    observed_at: 2026-04-23T11:55:41.669641+00:00
-    update_status: synced
-    notes: metadata captured
+    observed_ref: 6ea003962ea1bd3569eaf0c7d78bc5a111da9219
+    observed_at: 2026-12-18T13:23:40.300335+00:00
+    update_status: drifted
+    notes: new upstream ref detected
   - source_id: databricks-bundle-examples
-    observed_ref: a7bf6cd51e58ac2119e7f437c4b725ba6f44c81c
-    observed_at: 2026-04-23T11:55:43.024058+00:00
-    update_status: synced
-    notes: metadata captured
+    observed_ref: 1b358c3d3d82c1560aaed60a68647e1b2d5f0fd2
+    observed_at: 2026-12-18T13:23:41.267981+00:00
+    update_status: drifted
+    notes: new upstream ref detected
   - source_id: dbt-core
-    observed_ref: 4256ece364d1194a0c2b9797b623885db08b018c
-    observed_at: 2026-04-23T11:55:34.818154+00:00
-    update_status: synced
-    notes: metadata captured
+    observed_ref: b81a728f5d0bb2c9cb145338f2f8f9668ac0805c
+    observed_at: 2026-12-18T13:23:36.162897+00:00
+    update_status: drifted
+    notes: new upstream ref detected
   - source_id: json-schema-spec
     observed_ref: 
-    observed_at: 2026-04-23T11:55:48.784979+00:00
+    observed_at: 2026-12-18T13:23:50.285784+00:00
     update_status: blocked
     notes: HTTP Error 403: rate limit exceeded
   - source_id: langfuse
-    observed_ref: 
-    observed_at: 2026-04-23T11:55:48.536911+00:00
-    update_status: blocked
-    notes: HTTP Error 403: rate limit exceeded
+    observed_ref: 93d0328b551c8155f669e556d9f7cd72589ae247
+    observed_at: 2026-12-18T13:23:47.577401+00:00
+    update_status: drifted
+    notes: new upstream ref detected
   - source_id: llama-index
-    observed_ref: 5802b8ded5a3a0ed9b8153805134bfcde09eb375
-    observed_at: 2026-04-23T11:55:26.408681+00:00
-    update_status: synced
-    notes: metadata captured
+    observed_ref: 7735c135639c38700e7382420c993ac47a341cd2
+    observed_at: 2026-12-18T13:23:30.898511+00:00
+    update_status: drifted
+    notes: new upstream ref detected
   - source_id: marquez
-    observed_ref: 
-    observed_at: 2026-04-23T11:55:48.445040+00:00
-    update_status: blocked
-    notes: HTTP Error 403: rate limit exceeded
+    observed_ref: 180f37b22387146187af1ef0279e3ee1d1ccd789
+    observed_at: 2026-12-18T13:23:45.617270+00:00
+    update_status: drifted
+    notes: new upstream ref detected
   - source_id: mcp-servers
-    observed_ref: 4503e2d12b799448cd05f789dd40f9643a8d1a6c
-    observed_at: 2026-04-23T11:55:24.466601+00:00
-    update_status: synced
-    notes: metadata captured
+    observed_ref: 27190e142ff46b7795382ebdb54bff916d751726
+    observed_at: 2026-12-18T13:23:29.901034+00:00
+    update_status: drifted
+    notes: new upstream ref detected
   - source_id: opa
     observed_ref: 
-    observed_at: 2026-04-23T11:55:48.616112+00:00
+    observed_at: 2026-12-18T13:23:49.627345+00:00
     update_status: blocked
     notes: HTTP Error 403: rate limit exceeded
   - source_id: openai-agents-python
-    observed_ref: fe3a5e6c271839107be2e554f96438436787331c
-    observed_at: 2026-04-23T11:55:23.233615+00:00
-    update_status: synced
-    notes: metadata captured
+    observed_ref: 510ae4b53f909252fab2146777f361dc14f831b2
+    observed_at: 2026-12-18T13:23:28.791825+00:00
+    update_status: drifted
+    notes: new upstream ref detected
   - source_id: openapi-specification
     observed_ref: 
-    observed_at: 2026-04-23T11:55:48.655891+00:00
+    observed_at: 2026-12-18T13:23:49.789895+00:00
     update_status: blocked
     notes: HTTP Error 403: rate limit exceeded
   - source_id: openlineage
-    observed_ref: 76a6decc69494b54ed9b7fc41bb205b614dfccdc
-    observed_at: 2026-04-23T11:55:48.405684+00:00
-    update_status: synced
-    notes: metadata captured
+    observed_ref: 96a9e54ebd0b3fc9f2a2a0b2753afbae7c028211
+    observed_at: 2026-12-18T13:23:44.555411+00:00
+    update_status: drifted
+    notes: new upstream ref detected
   - source_id: openmetadata
-    observed_ref: ca8dd1e8cecf80bcbd2a2dd5b343c7eb52b2fba3
-    observed_at: 2026-04-23T11:55:46.483925+00:00
-    update_status: synced
-    notes: metadata captured
+    observed_ref: 0c239cb59e082a555b53305acf56ddf4612ea0a3
+    observed_at: 2026-12-18T13:23:43.420914+00:00
+    update_status: drifted
+    notes: new upstream ref detected
   - source_id: opentelemetry-specification
-    observed_ref: 
-    observed_at: 2026-04-23T11:55:48.572721+00:00
-    update_status: blocked
-    notes: HTTP Error 403: rate limit exceeded
+    observed_ref: 652afd3c1d6da789bd2df9ba1b72820283701bb4
+    observed_at: 2026-12-18T13:23:48.613381+00:00
+    update_status: drifted
+    notes: new upstream ref detected
   - source_id: phoenix
-    observed_ref: 
-    observed_at: 2026-04-23T11:55:48.500601+00:00
-    update_status: blocked
-    notes: HTTP Error 403: rate limit exceeded
+    observed_ref: 1052521714b9a5f680eab9fa698f63c5140ee492
+    observed_at: 2026-12-18T13:23:46.572423+00:00
+    update_status: drifted
+    notes: new upstream ref detected
   - source_id: protobuf
     observed_ref: 
-    observed_at: 2026-04-23T11:55:48.730725+00:00
+    observed_at: 2026-12-18T13:23:50.120800+00:00
     update_status: blocked
     notes: HTTP Error 403: rate limit exceeded
   - source_id: qdrant
-    observed_ref: eabee371fda447974a94d29fbaa675a6a596cc7b
-    observed_at: 2026-04-23T11:55:29.613708+00:00
-    update_status: synced
-    notes: metadata captured
+    observed_ref: f3b7a4fba9f7876d436d11018c106e1f2f14e926
+    observed_at: 2026-12-18T13:23:33.032679+00:00
+    update_status: drifted
+    notes: new upstream ref detected
   - source_id: qdrant-mcp-server
-    observed_ref: e4ec69b2daa187c8de86d860f09192200b4c834a
-    observed_at: 2026-04-23T11:55:30.960478+00:00
-    update_status: synced
-    notes: metadata captured
+    observed_ref: f161fe03b3f577dfae09d999039d57f76e6ff216
+    observed_at: 2026-12-18T13:23:34.096527+00:00
+    update_status: drifted
+    notes: new upstream ref detected
   - source_id: snowflake-mcp
-    observed_ref: 7b955c690d00c8cb0406a0c95d59005ebef23083
-    observed_at: 2026-04-23T11:55:36.160617+00:00
-    update_status: synced
-    notes: metadata captured
+    observed_ref: 662cb486395d79ab1ad0b3538f933fe6a686ce7c
+    observed_at: 2026-12-18T13:23:38.076487+00:00
+    update_status: drifted
+    notes: new upstream ref detected
   - source_id: soda-core
     observed_ref: 
-    observed_at: 2026-04-23T11:55:48.824164+00:00
+    observed_at: 2026-12-18T13:23:50.452429+00:00
     update_status: blocked
     notes: HTTP Error 403: rate limit exceeded
   - source_id: unity-catalog
-    observed_ref: c45eb2d29c86a178b3d70d9e5e3a49a82a0e6e1e
-    observed_at: 2026-04-23T11:55:44.535210+00:00
-    update_status: synced
-    notes: metadata captured
+    observed_ref: 0b28b4669a6637ac790c64893fcefafc8552fe22
+    observed_at: 2026-12-18T13:23:42.382106+00:00
+    update_status: drifted
+    notes: new upstream ref detected
   - source_id: unstructured
-    observed_ref: ed76bfe61e14588da0a3980c61611103ab4aca96
-    observed_at: 2026-04-23T11:55:28.215889+00:00
-    update_status: synced
-    notes: metadata captured
+    observed_ref: 6527a015c1fc6685d589fba1206ff3b6b72ece66
+    observed_at: 2026-12-18T13:23:31.924798+00:00
+    update_status: drifted
+    notes: new upstream ref detected
